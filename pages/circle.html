@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حساب الدائرة - الحاسبة الهندسية</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" href="../images/logo.png">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="../images/logo.png" alt="شعار الحاسبة الهندسية" class="logo">
+            <h1>الحاسبة الهندسية</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">الحسابات الهندسية</a>
+                    <div class="dropdown-content">
+                        <a href="square.html">المربع</a>
+                        <a href="rectangle.html">المستطيل</a>
+                        <a href="triangle.html">المثلث</a>
+                        <a href="circle.html">الدائرة</a>
+                        <a href="cube.html">المكعب</a>
+                    </div>
+                </li>
+                <li><a href="index.html#about">عن المطور</a></li>
+                <li><a href="index.html#contact">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="calculator-section">
+            <div class="calculator-container">
+                <h2 class="calculator-title">حساب الدائرة</h2>
+                <form id="circle-form">
+                    <div class="input-group">
+                        <label for="circle-radius">نصف القطر:</label>
+                        <input type="number" id="circle-radius" step="0.01" min="0" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="circle-unit">وحدة القياس:</label>
+                        <select id="circle-unit">
+                            <option value="سم">سنتيمتر (سم)</option>
+                            <option value="م">متر (م)</option>
+                            <option value="كم">كيلومتر (كم)</option>
+                            <option value="بوصة">بوصة (in)</option>
+                            <option value="قدم">قدم (ft)</option>
+                        </select>
+                    </div>
+                    <div class="calculator-buttons">
+                        <button type="button" id="calculate-circle" class="btn">حساب</button>
+                        <button type="button" class="reset-btn btn">إعادة تعيين</button>
+                    </div>
+                </form>
+                <div id="result-container" class="result-container">
+                    <h3>النتائج:</h3>
+                    <div id="result-list"></div>
+                </div>
+                <a href="index.html" class="back-link">العودة إلى الصفحة الرئيسية</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2025 - الحاسبة الهندسية</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
